@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+    <title>Irmãos Marios</title>
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+</head>
+
+<body>
+    <nav>
+        <div class="nav-bar">
+            <ul>
+                <li>
+                    <a href="#"><img
+                                    src="imgs/logo-header.png"
+                                    alt="logo-mario"
+                                >
+                    </a>
+                </li>
+                <li>
+                    <a
+                        href="#"
+                        onclick="mostraForms()"
+                    >Nossos Serviços</a>
+                </li>
+
+                <li>
+                    <a
+                        href="https://wa.me/5511989451332?text=Ol%C3%A1%2C%20preciso%20de%20ajudar%3F%20%3A%20)%20%3A(   "
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >Contatos
+                    </a>
+                </li>   
+
+                <li>
+                    <a href="#">Sobre
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+    <div class="div-mae">
+
+        <div class="content">
+
+            <img
+                class="img0"
+                src="imgs/logo.png"
+                alt="logo"
+            >
+
+            <p class="paragrafo">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Saepe ea assumenda
+                repellendus fugit mollitia
+                ratione
+                error eaque doloribus rem nostrum corporis sint illum cumque earum, alias accusamus nesciunt unde
+                itaque.
+            </p>
+            <p class="paragrafo">Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatem dolores, magnam
+                quod a voluptate
+                numquam
+                reiciendis quam atque cupiditate. Pariatur eligendi ullam eum quos ducimus magni fugit consequatur
+                quaerat
+                culpa.
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Soluta ipsum aspernatur consequatur quia
+                expedita
+                itaque omnis ex, error, illum reiciendis placeat officiis quibusdam velit assumenda repellat quos ullam
+                perspiciatis suscipit?
+            </p>
+
+            <button
+                onclick="mostraForms()"
+                class="botao"
+            >Entre em Contato</button>
+        </div>
+        <div class="ig">
+            <img
+                class="img1"
+                src="imgs/mario.png"
+                alt="Irmãos Marios"
+            >
+        </div>
+
+        <form
+            action="https://formcarry.com/s/nCmy6Rg6LtW"
+            method="POST"
+            enctype="multipart/form-data"
+            target="_blank"
+            class="formulario"
+        >
+
+            <input
+                required
+                type="text"
+                name="Nome"
+                placeholder="Nome"
+            >
+            <input
+                required
+                type="email"
+                name="email"
+                placeholder="E-Mail"
+            >
+            <input
+                required
+                type="tel"
+                name="Telefone"
+                placeholder="(DD)Telefone"
+            >
+            <textarea
+                required
+                name="Problema"
+                placeholder="Digite Seu Problema"
+            ></textarea>
+            <button class="buton">Pedir Orçamento</button>
+        </form>
+
+        <a
+            href="https://wa.me/5511989451332?text=Ol%C3%A1%2C%20preciso%20de%20ajudar%3F%20%3A%20)%20%3A(   "
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+            <!-- no open er no referrer sem abertura, sem referenciador -->
+            <!-- • href: define o endereço de destino do link.
+• target="_blank": instrui o navegador a abrir a página em uma nova aba ou janela.
+• rel="noopener noreferrer": impede que a nova página tenha acesso ao objeto de controle da aba original -->
+            <img
+                class="img2"
+                src="imgs/whatsapp.png"
+                alt="whatsapp"
+            >
+        </a>
+    </div>
+    <div class="video1">
+        <video
+            src="video/video.mp4"
+            autoplay
+            loop
+            muted
+        ></video>
+        <div class="mascara-video"></div>
+    </div>
+    <div
+        class="mascara-form"
+        onclick="esconderForm()"
+    ></div>
+</body>
+<script src="script.js"></script>
+
+</html>
